@@ -2,6 +2,9 @@
 
 MATLAB implementation of a Variable Step-Size Least Mean Squares (VSS-LMS) adaptive filtering algorithm for speech enhancement and noise suppression.
 
+## Key Result
+Achieved **24.12 dB SNR improvement** using VSS-LMS adaptive filtering.
+
 ## Project Overview
 
 This project investigates adaptive noise cancellation in speech signals using a Variable Step-Size LMS algorithm. A clean speech signal is intentionally corrupted with additive noise, and a correlated reference noise signal is used by an adaptive filter to estimate and suppress the noise component.
@@ -52,6 +55,23 @@ Unlike conventional LMS, the step size automatically increases during large erro
 | SNR Before Filtering | -6.79 dB |
 | SNR After Filtering  | 17.33 dB |
 | SNR Improvement      | 24.12 dB |
+
+## Results
+
+### Time-Domain Signal Comparison
+![Signal Comparison](orig_noisy_filtered.png)
+
+### Spectrogram Analysis
+![Spectrogram](noisy_filteredSpect.png)
+
+### MSE Convergence
+![MSE Convergence](blockAVGmse.png)
+
+### 3D MSE View
+![3D MSE](3dMSEconvergence.png)
+
+### Final MSE Snapshot
+![MSE](MSEcomp.png)
 
 ### Observations
 
