@@ -2,16 +2,16 @@
 
 MATLAB implementation of a Variable Step-Size Least Mean Squares (VSS-LMS) adaptive filtering algorithm for speech enhancement and noise suppression.
 
-## Key Result
+## Key Result :
 Achieved **24.12 dB SNR improvement** using VSS-LMS adaptive filtering.
 
-## Project Overview
+## Project Overview :
 
 This project investigates adaptive noise cancellation in speech signals using a Variable Step-Size LMS algorithm. A clean speech signal is intentionally corrupted with additive noise, and a correlated reference noise signal is used by an adaptive filter to estimate and suppress the noise component.
 
 Unlike conventional LMS filtering, the proposed approach dynamically adjusts the step size according to the instantaneous error, providing a balance between convergence speed and stability.
 
-## Methodology
+## Methodology :
 
 The system consists of:
 
@@ -22,7 +22,7 @@ The system consists of:
 * Variable step-size adaptation
 * Performance evaluation using SNR and MSE
 
-## Algorithm
+## Algorithm :
 
 The core of this project is the Variable Step-Size LMS algorithm.
 
@@ -48,7 +48,7 @@ w(n+1) = w(n) + μ(n)x(n)e(n)
 
 Unlike conventional LMS, the step size automatically increases during large errors for faster adaptation and decreases during convergence for improved stability.
 
-## Key Results
+## Key Results :
 
 | Metric               | Value    |
 | -------------------- | -------- |
@@ -56,7 +56,7 @@ Unlike conventional LMS, the step size automatically increases during large erro
 | SNR After Filtering  | 17.33 dB |
 | SNR Improvement      | 24.12 dB |
 
-## Results
+## Results :
 
 ### Time-Domain Signal Comparison
 ![Signal Comparison](orig_noisy_filtered.png)
@@ -73,7 +73,7 @@ Unlike conventional LMS, the step size automatically increases during large erro
 ### Final MSE Snapshot
 ![MSE](MSEcomp.png)
 
-### Observations
+### Observations :
 
 * Significant reduction in background noise.
 * Preservation of important speech characteristics.
@@ -81,7 +81,7 @@ Unlike conventional LMS, the step size automatically increases during large erro
 * Stable adaptive behavior demonstrated through block-averaged MSE analysis.
 * Spectrogram analysis confirms suppression of unwanted frequency components.
 
-## Repository Contents
+## Repository Contents :
 
 * MATLAB implementation (`MainDSPvsslms.m`)
 * Time-domain signal comparison plots
@@ -89,7 +89,7 @@ Unlike conventional LMS, the step size automatically increases during large erro
 * MSE convergence visualizations
 * Performance evaluation outputs
 
-## Future Improvements
+## Future Improvements :
 
 * Real-time speech enhancement implementation
 * Comparison with RLS and NLMS algorithms
